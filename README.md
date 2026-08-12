@@ -30,7 +30,8 @@ then got built properly enough to hand to someone else. Mostly macOS, mostly Swi
 
 | | |
 |---|---|
-| **[Archive Processor](https://github.com/charlesapetersen/archiveprocessor)** | OCR, searchable PDFs and filesystem tagging for digitised archive photographs. Archived here; development continues in the Archive Suite monorepo alongside its companion reader app. |
+| **[Archive Suite](https://github.com/charlesapetersen/Archive-Suite)** | Three macOS apps for turning shelves of photographed documents into an archive you can actually work in. **Processor** captures from an iPhone or Android companion, OCRs, and writes a tagged two-page PDF; **Reader** finds, reads and triages ~100k of them without touching Spotlight; **Notes** takes provenance-first notes that keep a durable link back to the exact source page. Built around one rule: archival images can never be re-shot, so nothing is ever deleted, moved or rewritten. |
+| **[Archive Processor](https://github.com/charlesapetersen/archiveprocessor)** | The Processor's original standalone repo, kept read-only for its v1.0.0–v3.8.2 history. Development moved into the Suite above. |
 
 ---
 
