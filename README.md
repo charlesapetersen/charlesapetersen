@@ -14,7 +14,7 @@
 
 | | |
 |---|---|
-| **[Vision OCR](https://github.com/charlesapetersen/vision-ocr)** | Turns a scanned PDF into one you can actually search — same page, but the words select, copy and answer ⌘F. Uses Apple's Vision framework, so nothing you scan is ever uploaded. [**Download**](https://github.com/charlesapetersen/vision-ocr/releases/latest) |
+| **[Vision OCR](https://github.com/charlesapetersen/vision-ocr)** | Turns a scanned PDF into one you can actually search — same page, but the words select, copy and answer ⌘F. Uses Apple's Vision framework, so nothing you scan is ever uploaded. |
 | **[PDF Text Clean Copy](https://github.com/charlesapetersen/pdf-text-clean-copy)** | Copy text out of a PDF without the hard line breaks. `⌘C`, then press `C` again. Rejoins hyphenated words using the system dictionary, fixes ligatures, and needs no system permissions. |
 
 ### ✍️ Writing
