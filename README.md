@@ -27,5 +27,5 @@
 
 | | |
 |---|---|
-| **[Zotero PDF Transfer](https://github.com/charlesapetersen/zotero-pdf-transfer)** | Send the PDF attachments of selected items out to a working folder, edit them with any tool, then put the changed ones back **in place** — item keys, tags, notes and collections all survive. Fails closed: it never overwrites without hash-proving what it's replacing. |
+| **[Zotero PDF Transfer](https://github.com/charlesapetersen/zotero-pdf-transfer)** | Send the PDF attachments of selected items out to a working folder, edit them with any tool, then put the changed ones back **in place** — item keys, tags, notes and collections all survive. Fails closed: it never overwrites without hash-proving what it's replacing. Combine with Vision OCR to re-OCR large batches of PDFs at once. |
 | **[ZoteroTabs](https://github.com/charlesapetersen/ZoteroTabs)** | Save every tab in the current Chrome window to Zotero in one click, through the Connector — so you get real item metadata and PDFs, not HTML snapshots. |
