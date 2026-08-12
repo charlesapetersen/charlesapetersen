@@ -1,7 +1,6 @@
 # Charles Petersen
 
-I'm a historian. Everything here started as a tool I needed for my own research and writing,
-then got built properly enough to hand to someone else. Mostly macOS, mostly Swift, all MIT.
+"Claude, make me a shovel. Now don't touch the shovel"
 
 ---
 
