@@ -1,6 +1,6 @@
 # Charles Petersen
 
-"Claude, make me a shovel. Now don't touch the shovel"
+"Claude, make me a shovel. Now don't touch the shovel."
 
 ---
 
