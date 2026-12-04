@@ -9,6 +9,8 @@
 | | |
 |---|---|
 | **[Archive Suite](https://github.com/charlesapetersen/Archive-Suite)** | Three macOS apps for turning shelves of photographed documents into an archive you can actually work in. **Processor** captures from an iPhone or Android companion, OCRs, and writes a tagged two-page PDF; **Reader** finds, reads and triages ~100k of them without touching Spotlight; **Notes** takes provenance-first notes that keep a durable link back to the exact source page. Built around one rule: archival images can never be re-shot, so nothing is ever deleted, moved or rewritten. |
+| **[US Business History: The Major Public Archives](https://charlesapetersen.github.io/us-business-archives/)** | A survey of major US business history archives with a variety of tools for discovery, exploration, and analysis. |
+
 
 ### 📄 Reading scans and PDFs
 
